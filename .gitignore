@@ -1,0 +1,13 @@
+/target/
+/.cache/
+/artifacts/
+/test-output/
+/local-media/
+/local-sdk/
+.env
+.env.*
+!.env.example
+*.log
+*.dmp
+.DS_Store
+Thumbs.db

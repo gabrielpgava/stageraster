@@ -1,0 +1,18 @@
+schema: spec-driven
+context: |
+  StageRaster, da Ideal Opposite: media server desktop para eventos ao vivo.
+  Rust; primeiro alvo Windows x64. Prioridade: playback linear H.264 sem conversão, mapping LED, interface familiar, entradas inteligentes, geradores GPU.
+  D3D11/GStreamer/egui são candidatos até prova técnica. Consultar AGENTS.md e docs/.
+  Uma mudança ativa por vez, sem orquestração; revisão do mantenedor antes do Apply, verificação focada e Archive. Documentação em português, identificadores técnicos literais.
+  Não tratar backlog como comportamento entregue. Offline, sem exposição acidental da saída, sem readback integral na rota GPU quando viável, filas limitadas.
+rules:
+  proposal:
+    - Indicar objetivo observável, dependências, escopo e fora de escopo.
+    - Registrar impactos em performance, saída e licenças quando pertinentes.
+  specs:
+    - Escrever requisitos SHALL/MUST e cenários reproduzíveis, incluindo falhas e segurança operacional.
+  design:
+    - Separar hipóteses de decisões validadas; explicitar alternativas, ownership, filas, relógio e orçamento quando pertinentes.
+  tasks:
+    - Tarefas pequenas e sequenciais; incluir teste focado, evidências e documentação.
+    - Não iniciar próxima mudança; não marcar testes de hardware não executados.
